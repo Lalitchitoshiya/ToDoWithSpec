@@ -10,9 +10,9 @@
 **Interfaces:**
 - Produces: `specs/conventions/01-epics-and-ids.md` … `05-database.md` — the contract every later agent follows; `specs/decisions/` — the approved design; GitHub issues for every task in rounds 1–6, labelled per the issue table.
 
-- [ ] **Step 1: Copy the specs into the repo layout**: `docs/superpowers/plans/2026-12-17-plan-1-repo-and-specs/conventions/*.md` → `specs/conventions/`, and `docs/superpowers/specs/2026-12-17-todo-with-sdd/*.md` → `specs/decisions/`. Copy unchanged; the `docs/superpowers` originals stay as the planning record.
-- [ ] **Step 2: Write `README.md`**: one paragraph on what the repo is (a Go todo API built spec-first), the pipeline line from [design 01-intent.md](../../../specs/2026-12-17-todo-with-sdd/01-intent.md), a table "Layer → folder → status" (all `planned`), and links to `specs/decisions/` (copy of the design folder) and `specs/conventions/`.
-- [ ] **Step 3: Initialise and publish**
+- [x] **Step 1: Copy the specs into the repo layout**: `docs/superpowers/plans/2026-12-17-plan-1-repo-and-specs/conventions/*.md` → `specs/conventions/`, and `docs/superpowers/specs/2026-12-17-todo-with-sdd/*.md` → `specs/decisions/`. Copy unchanged; the `docs/superpowers` originals stay as the planning record.
+- [x] **Step 2: Write `README.md`**: one paragraph on what the repo is (a Go todo API built spec-first), the pipeline line from [design 01-intent.md](../../../specs/2026-12-17-todo-with-sdd/01-intent.md), a table "Layer → folder → status" (all `planned`), and links to `specs/decisions/` (copy of the design folder) and `specs/conventions/`.
+- [x] **Step 3: Initialise and publish**
 
 ```bash
 git init -b main
@@ -22,10 +22,12 @@ gh repo create ToDoWithSpec --public --source . --push --description "Go todo AP
 ```
 Expected: `gh repo view ToDoWithSpec --json visibility` prints `"visibility":"PUBLIC"`.
 
-- [ ] **Step 4: Create labels** — `gh label create <name> --force` for each label in Global Constraints.
-- [ ] **Step 5: Create one issue per task in rounds 1–6** using the issue table below (`gh issue create --title … --label … --body "Plan: docs/superpowers/plans/2026-12-17-plan-1-repo-and-specs/tasks/<task file>"`). Record the issue numbers in the issue table in this file and commit (`docs: record task issue numbers`).
+- [x] **Step 4: Create labels** — `gh label create <name> --force` for each label in Global Constraints.
+- [x] **Step 5: Create one issue per task in rounds 1–6** using the issue table below (`gh issue create --title … --label … --body "Plan: docs/superpowers/plans/2026-12-17-plan-1-repo-and-specs/tasks/<task file>"`). Record the issue numbers in the issue table in this file and commit (`docs: record task issue numbers`).
 
 #### Issue table
+
+Created 2026-12-17 in `Lalitchitoshiya/ToDoWithSpec`: **issue number = task number** (#1–#19; tasks 8–12 and 15–19 have one issue each).
 
 | Task | Round | Title | Labels |
 |---|---|---|---|
