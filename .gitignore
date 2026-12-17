@@ -1,0 +1,32 @@
+# Go
+/bin/
+*.exe
+*.test
+*.out
+coverage.*
+vendor/
+
+# Node
+node_modules/
+
+# SQLite
+*.db
+*.db-*
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Claude Code per-session state
+.claude/handoff.md
+.claude/settings.local.json
+
+# Superseded brainstorm draft
+Temp/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
